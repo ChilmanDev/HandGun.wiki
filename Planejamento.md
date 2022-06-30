@@ -20,10 +20,12 @@ O único porém é que por mais que seja minha vontade, atualmente não tenho a 
 ## Tecnologia
 Com a pergunta "O que fazer?" respondida chegou a a hora de entender o "Como?". O objetivo agora era selecionar os componentes eletrônicos e o modelo de Arduino que juntos fossem capazes de suprir todas as funções necessárias para o projeto: captação de movimento, tracking dos dedos, e conexão sem fio - que não foi citada anteriormente mas é interessante já que se trata de um controle que vai se mover bastante -, além de funções simples como botão para atuar o disparo.
 
+Outro pequeno detalhe que levei em consideração foi tentar reduzir ao máximo ou até extinguir a necessidade de trabalhar com solda, sei que eu seria capaz fazer isso, porém não tinha uma área de trabalho ideal para manusear um ferro de solda com tranquilidade.
+
 Com a orientação do meu professor e um pouco de pesquisa consegui rapidamente selecionar os componentes necessários para o desenvolvimento do projeto.
 
 ### Arduino - Cérebro
-
+Para este componente eu poderia optar por diversos modelos. Primeiramente estava considerando a utilização de um [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) ou [Arduino Micro](https://docs.arduino.cc/hardware/micro), por mais que o modelo Uno não seja tão pequeno quanto o Micro, ambos tem um tamanho aceitável para colocar em uma luva além de serem capazes de suprir todas funções básicas de Arduino que seriam necessárias (quantidade de portas, forma de alimentação de energia, passagem de dados). O porém desses modelos é que eu teria de utilizar unidades de **conexão sem fio** e de **captação de movimento** (componentes que capturam variação de ângulo e, em alguns casos, movimento)
 
 
 ## Gameplay
