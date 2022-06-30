@@ -10,7 +10,7 @@ Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e algu
 ## O que você vai encontrar nesta wiki
 Aqui eu vou detalhar todo o processo de desenvolvimento deste projeto, focando claro no diferencial, que é o desenvolvimento e utilização de um "controle próprio" com Arduino. O jogo que foi desenvolvido não depende da utilização do Arduino mas foi feito com a intenção de ter a melhor experiência utilizando ele, esse jogo em si é bastante simples mas ainda farei questão de explicar brevemente o seu funcionamento.
 
-## Sessões presentes nesta wiki:
+## Sessões disponíveis:
 * ### [Planejamento](https://github.com/lChilmanl/HandGun/wiki/Planejamento)
   * [Conceito](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#conceito)
   * [Tecnologia](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#tecnologia)
