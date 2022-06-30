@@ -11,7 +11,7 @@ Focando na ideia da Power Glove eu continuei pensando em ideias de projeto até 
 ## Conceito
 Inspirado pela Power Glove e levando meu gosto por VR/AR acabei chegando numa ideia que combinasse um pouco de cada um desses de forma interessante e que não tivesse uma complexidade muito grande de ser desenvolvido, afinal esta foi minha primeira experiência trabalhando com Arduino e eletrônica no geral.
 
-A ideia se trata de uma "reinvenção" ou "adaptação" de Beat Saber, um dos jogos mais populares nas plataformas de VR. Caso você não esteja familiarizado, Beat Saber é um jogo de ritmo, um "runner parado" por assim dizer, em que os alvos vêm até sua direção e você deve destruí-los. No jogo você tem dois sabres, vermelho para mão esquerda e azul para mão direita, e para destruir um alvo você tem de usar o sabre da cor correta e cortá-lo na orientação indicada pelo alvo.
+A ideia se trata de uma "reinvenção" ou "adaptação" de [Beat Saber](https://store.steampowered.com/app/620980/Beat_Saber/), um dos jogos mais populares nas plataformas de VR. Caso você não esteja familiarizado, Beat Saber é um jogo de ritmo, um "runner parado" por assim dizer, em que os alvos vêm até sua direção e você deve destruí-los. No jogo você tem dois sabres, vermelho para mão esquerda e azul para mão direita, e para destruir um alvo você tem de usar o sabre da cor correta e cortá-lo na orientação indicada pelo alvo.
  
 Minha ideia foi, basicamente, substituir os sabres de luz por uma arma ou algo que disparasse projéteis ou feitiços, dai o nome super pensado para o projeto. Então pensei nos pontos principais do projeto:
 * O sistema de pontuação e fase no geral seria bem similar ao de Beat Saber, que é bem padrão para qualquer jogo de ritmo
