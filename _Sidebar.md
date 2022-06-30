@@ -1,3 +1,4 @@
+* ## [Sobre o projeto](https://github.com/lChilmanl/HandGun/wiki)
 * ## [Planejamento](https://github.com/lChilmanl/HandGun/wiki/Planejamento)
   * [Conceito](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#conceito)
   * [Tecnologia](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#tecnologia)
