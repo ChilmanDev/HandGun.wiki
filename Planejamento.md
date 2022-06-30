@@ -1,4 +1,4 @@
-**Uma versão resumida e em formato de apresentação desta sessão está disponível no repositório [aqui](https://github.com/lChilmanl/HandGun/blob/main/Docs/HandGun_Planejamento.pdf).**
+_**Uma versão resumida e em formato de apresentação desta sessão está disponível no repositório [aqui](https://github.com/lChilmanl/HandGun/blob/main/Docs/HandGun_Planejamento.pdf).**_
 
 O primeiro passo em qualquer projeto é decidir o que fazer, e pra mim foi bastante difícil. Considerei algumas possibilidades do que fazer, mas toda vez que começava a desenvolver mais a ideia acabava desistindo porque parecia muito complexo de desenvolver ou não ficaria divertido de jogar, eu justamente estava atrás de uma ideia que fosse o equilíbrio entre esses dois.
 
