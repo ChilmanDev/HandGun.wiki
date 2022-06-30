@@ -18,6 +18,8 @@ Minha ideia foi, basicamente, substituir os sabres de luz por uma arma ou algo q
 O único porém é que por mais que seja minha vontade, atualmente não tenho a possibilidade de desenvolver projetos para VR, que seria a plataforma ideal para o projeto, mas isso acabou dando até mais sentido em desenvolver a Hand Gun pois ela passa a ser uma plataforma alternativa ao VR com funções bastante similares, pelo menos dentro das limitações do projeto.
 
 ## Tecnologia
+_É importante citar que aqui estou relatando as escolhas de modelos e componentes que eu fiz, não as únicas possíveis para o projeto, então caso você queira replicar o projeto lembre que existem muitos itens que podem ser substituídos facilmente ou até mesmo você pode pensar em uma solução completamente diferente para realizar as mesmas funções, como vai ser possível de ver que eu mesmo fiz para o tracking dos dedos._
+
 Com a pergunta "O que fazer?" respondida chegou a a hora de entender o "Como?". O objetivo agora era selecionar os componentes eletrônicos e o modelo de Arduino que juntos fossem capazes de suprir todas as funções necessárias para o projeto: captação de movimento, tracking dos dedos, e conexão sem fio - que não foi citada anteriormente mas é interessante já que se trata de um controle que vai se mover bastante -, além de funções simples como botão para atuar o disparo.
 
 Outro pequeno detalhe que levei em consideração foi tentar reduzir ao máximo ou até extinguir a necessidade de trabalhar com solda, sei que eu seria capaz fazer isso, porém não tinha uma área de trabalho ideal para manusear um ferro de solda com tranquilidade.
@@ -31,6 +33,7 @@ Levando isso em consideração e, de novo, com a orientação do professor Ferna
 * Tamanho compacto
 * Unidade de conexão WiFi nativa
 * Unidade IMU(acelerômetro + giroscópio) nativa
+
 
 
 ## Gameplay
