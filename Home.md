@@ -15,3 +15,6 @@ Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e algu
   * Problemas
   * Soluções
 * ### [Resultado Final](https://github.com/lChilmanl/HandGun/wiki/Resultado-Final)
+  * Análise do resultados
+  * Sobre o repositório
+  * Instruções do Jogo
