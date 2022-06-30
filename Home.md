@@ -10,7 +10,7 @@ Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e algu
   * Conceito
   * Tecnologia
   * Gameplay
-* ### Desenvolvimento
+* ### [Desenvolvimento](https://github.com/lChilmanl/HandGun/wiki/Desenvolvimento)
   * Progresso
   * Problemas
   * Soluções
