@@ -3,6 +3,15 @@
 Primeiramente gostaria de situar um pouco este projeto. HandGun foi o projeto que desenvolvi para a disciplina acadêmica **Projetos de Jogos: Plataforma Alternativas** dentro do curso de **Jogos Digitais** na **Universidade do Vale do Rio dos Sinos - UNISINOS** na primeira metade de 2022. O "desafio" que foi dado para toda a classe era desenvolver um jogo que justifique a utilização de uma plataforma/controle físico que também teria que ser desenvolvido. Para esse hardware fomos direcionados para preferenciar o uso de Arduinos como peça central.
 Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e alguns componentes eletrônicos assim como utilização do **Tinkercad** foi a base que foi dada para os alunos. No meu caso, previamente a este projeto, eu não possuía nenhum conhecimento ou prática com eletrônica nem Arduinos.
 ***
-## asf
+## Sessões presentes nesta wiki:
+* Planejamento 
+  * Conceito
+  * Tecnologia
+  * Gameplay
+* Desenvolvimento
+  * Progresso
+  * Problemas
+  * Soluções
+* Resultado Final
 
 ## awfaf
