@@ -20,6 +20,12 @@ O único porém é que por mais que seja minha vontade, atualmente não tenho a 
 ## Tecnologia
 Com a pergunta "O que fazer?" respondida chegou a a hora de entender o "Como?". O objetivo agora era selecionar os componentes eletrônicos e o modelo de Arduino que juntos fossem capazes de suprir todas as funções necessárias para o projeto: captação de movimento, tracking dos dedos, e conexão sem fio - que não foi citada anteriormente mas é interessante já que se trata de um controle que vai se mover bastante -, além de funções simples como botão para atuar o disparo.
 
+Com a orientação do meu professor e um pouco de pesquisa consegui rapidamente selecionar os componentes necessários para o desenvolvimento do projeto.
+
+### Arduino - Cérebro
+
+
+
 ## Gameplay
 Com esse conceito inicial tive de desenvolver os pontos principais do projeto:
 * O sistema de pontuação e fase no geral seria similar ao de Beat Saber, que é bem padrão para qualquer jogo de ritmo
