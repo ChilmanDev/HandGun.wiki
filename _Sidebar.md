@@ -1,4 +1,4 @@
-* ## [Planejamento](https://github.com/lChilmanl/HandGun/wiki/Planejamento)
+* ### [Planejamento](https://github.com/lChilmanl/HandGun/wiki/Planejamento)
   * [Conceito](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#conceito)
   * [Tecnologia](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#tecnologia)
   * [Gameplay](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#gameplay)
