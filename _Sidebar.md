@@ -8,6 +8,6 @@
   * Problemas
   * Soluções
 * ## [Resultado Final](https://github.com/lChilmanl/HandGun/wiki/Resultado-Final)
-  * Análise dos resultados
+  * Análise do resultado
   * Sobre o repositório
   * Instruções do Jogo
