@@ -11,7 +11,8 @@ Aqui eu vou detalhar todo o processo de desenvolvimento deste projeto, focando c
 **Arquivos do projeto disponíveis em links dentro das sessões da wiki e diretamente no [Repositório](https://github.com/lChilmanl/HandGun).**
 
 ## Aviso
-No início do desenvolvimento este projeto não estava planejado para ser publicamente compartilhado, então você encontrará alguns problemas se for experimentar ele. Os códigos não estão comentados, existem códigos que não estão sendo usados mas não foram excluídos, e o principal é que a estrutura dos códigos está longe do ideal, a finalização do projeto foi feita as pressas então eu foquei em deixar ele funcional mas não tive tempo de corrigir esses aspectos, o principal sendo a estrutura do código. -"_desculpa, sério_"
+No início do desenvolvimento este projeto não estava planejado para ser publicamente compartilhado, então você encontrará alguns problemas se for experimentar ele. Os códigos não estão comentados, existem códigos que não estão sendo usados mas não foram excluídos, e o principal é que a estrutura dos códigos está longe do ideal, a finalização do projeto foi feita as pressas então eu foquei em deixar ele funcional mas não tive tempo de corrigir esses aspectos, o principal sendo a estrutura do código. 
+-"_desculpa, sério_"
 
 ## Sessões disponíveis:
 * ### [Planejamento](https://github.com/lChilmanl/HandGun/wiki/Planejamento)
