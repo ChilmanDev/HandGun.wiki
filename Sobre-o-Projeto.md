@@ -4,14 +4,12 @@ Primeiramente gostaria de situar um pouco este projeto. HandGun foi o projeto qu
 Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e alguns componentes eletrônicos assim como utilização do **Tinkercad** foi a base que foi dada para os alunos. No meu caso, previamente a este projeto, eu não possuía nenhum conhecimento ou prática com eletrônica nem Arduinos.
 ***
 ## Sessões presentes nesta wiki:
-* Planejamento 
+* ### Planejamento 
   * Conceito
   * Tecnologia
   * Gameplay
-* Desenvolvimento
+* ### Desenvolvimento
   * Progresso
   * Problemas
   * Soluções
-* Resultado Final
-
-## awfaf
+* ### Resultado Final
