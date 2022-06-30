@@ -25,7 +25,9 @@ Outro pequeno detalhe que levei em consideração foi tentar reduzir ao máximo 
 Com a orientação do meu professor e um pouco de pesquisa consegui rapidamente selecionar os componentes necessários para o desenvolvimento do projeto.
 
 ### Arduino - Cérebro
-Para este componente eu poderia optar por diversos modelos. Primeiramente estava considerando a utilização de um [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) ou [Arduino Micro](https://docs.arduino.cc/hardware/micro), por mais que o modelo Uno não seja tão pequeno quanto o Micro, ambos tem um tamanho aceitável para colocar em uma luva além de serem capazes de suprir todas funções básicas de Arduino que seriam necessárias (quantidade de portas, forma de alimentação de energia, passagem de dados). O porém desses modelos é que eu teria de utilizar unidades de **conexão sem fio** e de **captação de movimento** (componentes que capturam variação de ângulo e, em alguns casos, movimento)
+Para este componente eu poderia optar por diversos modelos. Primeiramente estava considerando a utilização de um [Arduino Uno](https://docs.arduino.cc/hardware/uno-rev3) ou [Arduino Micro](https://docs.arduino.cc/hardware/micro), por mais que o modelo Uno não seja tão pequeno quanto o Micro, ambos tem um tamanho aceitável para colocar em uma luva além de serem capazes de suprir todas funções básicas de Arduino que seriam necessárias (quantidade de portas, forma de alimentação de energia, passagem de dados). O porém desses modelos é que eu teria de utilizar unidades de **conexão sem fio** e de **captação de movimento** (componentes que capturam variação de ângulo e, em alguns casos, movimento). Mesmo que não seja um grande problema, o ideal seria um modelo que já possuísse essas funções, para simplificar desenvolvimento além de reduzir o valor gasto. 
+
+Levando isso em consideração e, de novo, com a orientação do professor Fernando Pinho Marson o modelo de Arduino escolhido para o projeto foi o Arduino Nano IoT 33
 
 
 ## Gameplay
