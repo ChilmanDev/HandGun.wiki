@@ -2,7 +2,7 @@ _**Uma versão resumida e em formato de apresentação desta sessão está dispo
 
 O primeiro passo em qualquer projeto é decidir o que fazer, e pra mim foi bastante difícil. Considerei algumas possibilidades do que fazer, mas toda vez que começava a desenvolver mais a ideia acabava desistindo porque parecia muito complexo de desenvolver ou não ficaria divertido de jogar, eu justamente estava atrás de uma ideia que fosse o equilíbrio entre esses dois.
 
-Uma coisa só se manteve entre as diversas ideias que tive, desde o princípio, que era fazer algo similar a uma Power Glove. Eu sou fissurado por VR/AR, mesmo não tendo muitas oportunidades de experimentar a tecnologia em primeira mão, e desde que fiquei sabendo da da Power Glove original que foi criada muito antes da tecnologia VR se tornar vastamente presente fiquei com vontade de fazer algo parecido, porque vamos encarar é simplesmente legal demais.
+Uma coisa só se manteve entre as diversas ideias que tive, desde o princípio, que era fazer algo similar a uma Power Glove. Eu sou fissurado por VR/AR, mesmo não tendo tido muitas oportunidades de experimentar a tecnologia em primeira mão, e desde que fiquei sabendo da da Power Glove original que foi criada muito antes da tecnologia VR se tornar vastamente presente fiquei com vontade de fazer algo parecido, porque vamos encarar é simplesmente legal demais.
 
 Focando na ideia da Power Glove eu continuei pensando em ideias de projeto até que finalmente cheguei no conceito inicial da Hand Gun, que parecia ser a ideia mais promissora dentre as demais que tive, com isso me decidi por seguir pra frente com ela.
 
