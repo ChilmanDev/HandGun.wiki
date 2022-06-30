@@ -2,8 +2,8 @@
   * [Conceito](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#conceito)
   * [Tecnologia](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#tecnologia)
   * [Gameplay](https://github.com/lChilmanl/HandGun/wiki/Planejamento/#gameplay)
-* ### [Desenvolvimento](https://github.com/lChilmanl/HandGun/wiki/Desenvolvimento)
+* ## [Desenvolvimento](https://github.com/lChilmanl/HandGun/wiki/Desenvolvimento)
   * Progresso
   * Problemas
   * Soluções
-* ### [Resultado Final](https://github.com/lChilmanl/HandGun/wiki/Resultado-Final)
+* ## [Resultado Final](https://github.com/lChilmanl/HandGun/wiki/Resultado-Final)
