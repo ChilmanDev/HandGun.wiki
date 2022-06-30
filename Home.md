@@ -4,7 +4,7 @@ Primeiramente gostaria de situar um pouco este projeto. HandGun, nome que dei ap
 
 Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e alguns componentes eletrônicos, assim como utilização do **Tinkercad**, foi a base que foi dada para os alunos realizarem o projeto. No meu caso, previamente a esta atividade, eu não possuía nenhum conhecimento ou prática com eletrônica nem Arduinos, apenas com desenvolvimento de jogos e programação.
 
-[Repositório](https://github.com/lChilmanl/HandGun)
+### [Repositório](https://github.com/lChilmanl/HandGun)
 
 ***
 
