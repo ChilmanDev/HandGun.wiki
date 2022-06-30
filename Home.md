@@ -25,6 +25,6 @@ No início do desenvolvimento este projeto não estava planejado para ser public
   * Problemas
   * Soluções
 * ### [Resultado Final](https://github.com/lChilmanl/HandGun/wiki/Resultado-Final)
-  * Análise do resultados
+  * Análise do resultado
   * Sobre o repositório
   * Instruções do Jogo
