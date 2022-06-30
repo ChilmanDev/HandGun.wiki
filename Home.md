@@ -4,11 +4,11 @@ Primeiramente gostaria de situar um pouco este projeto. HandGun, nome que dei ap
 
 Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e alguns componentes eletrônicos, assim como utilização do **Tinkercad**, foi a base que foi dada para os alunos realizarem o projeto. No meu caso, previamente a esta atividade, eu não possuía nenhum conhecimento ou prática com eletrônica nem Arduinos, apenas com desenvolvimento de jogos e programação.
 
-**Arquivos do projeto disponíveis no [Repositório](https://github.com/lChilmanl/HandGun).**
-
 ***
 ## O que você vai encontrar nesta wiki
 Aqui eu vou detalhar todo o processo de desenvolvimento deste projeto, focando claro no diferencial, que é o desenvolvimento e utilização de um "controle próprio" com Arduino. O jogo que foi desenvolvido não depende da utilização do Arduino mas foi feito com a intenção de ter a melhor experiência utilizando ele, esse jogo em si é bastante simples mas ainda farei questão de explicar brevemente o seu funcionamento.
+
+**Os arquivos do projeto estão disponíveis no [Repositório](https://github.com/lChilmanl/HandGun) e também estarão linkados onde necessário dentro das sessões da wiki**
 
 ## Sessões disponíveis:
 * ### [Planejamento](https://github.com/lChilmanl/HandGun/wiki/Planejamento)
