@@ -13,7 +13,10 @@ Inspirado pela Power Glove e levando meu gosto por VR/AR acabei chegando numa id
 
 A ideia se trata de uma "reinvenção" ou "adaptação" de Beat Saber, um dos jogos mais populares nas plataformas de VR. Caso você não esteja familiarizado, Beat Saber é um jogo de ritmo, um "runner parado" por assim dizer, em que os alvos vêm até sua direção e você deve destruí-los. No jogo você tem dois sabres, vermelho para mão esquerda e azul para mão direita, e para destruir um alvo você tem de usar o sabre da cor correta e cortá-lo na orientação indicada pelo alvo.
  
-Minha ideia foi, basicamente, substituir os sabres de luz por uma arma ou algo que disparasse projéteis ou feitiços, dai o nome super pensado para o projeto. O sistema de pontuação e fase no geral seria bem similar ao de Beat Saber, que é bem padrão para qualquer jogo de ritmo. A mira desta "arma" seria feita com a mão acompanhando o movimento assim como os controles de VR fazem, e além disso todas outras funções e botões seriam colocadas nesse controle em forma de luva o que retrata muito bem o que a Power Glove fazia.
+Minha ideia foi, basicamente, substituir os sabres de luz por uma arma ou algo que disparasse projéteis ou feitiços, dai o nome super pensado para o projeto. Então pensei nos pontos principais do projeto:
+* O sistema de pontuação e fase no geral seria bem similar ao de Beat Saber, que é bem padrão para qualquer jogo de ritmo
+* A mira desta "arma" seria feita com a mão acompanhando o movimento assim como os controles de VR fazem, e além disso todas outras funções e botões seriam colocadas nesse controle em forma de luva o que retrata muito bem o que a Power Glove fazia.
+* Fazer traking da posição dos dedos para que os disparos tivessem uma variação de acordo com a pose que esteja sendo feita com a mão. Para destruir os alvos deve ser usado o tipo de disparo correto
 
 O único porém é que por mais que seja minha vontade, atualmente não tenho a possibilidade de desenvolver projetos para VR, que seria a plataforma ideal para o projeto, mas isso acabou dando até mais sentido em desenvolver a Hand Gun pois ela passa a ser uma plataforma alternativa ao VR com funções bastante similares, pelo menos dentro das limitações do projeto.
 
