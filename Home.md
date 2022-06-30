@@ -7,7 +7,7 @@ Isso junto de de uma breve orientação sobre o funcionamento de Arduinos e algu
 
 ## Sessões presentes nesta wiki:
 * ### [Planejamento](https://github.com/lChilmanl/HandGun/wiki/Planejamento)
-  * Conceito
+  * [Conceito](https://github.com/lChilmanl/HandGun/wiki/Planejamento/_edit#conceito)
   * Tecnologia
   * Gameplay
 * ### [Desenvolvimento](https://github.com/lChilmanl/HandGun/wiki/Desenvolvimento)
