@@ -6,6 +6,8 @@ Uma coisa só se manteve entre as diversas ideias que tive, desde o princípio, 
 
 Focando na ideia da Power Glove eu continuei pensando em ideias de projeto até que finalmente cheguei no conceito inicial da Hand Gun, que parecia ser a ideia mais promissora dentre as demais que tive, com isso me decidi por seguir pra frente com ela.
 
+***
+
 ## Conceito
 ## Tecnologia
 ## Gameplay
