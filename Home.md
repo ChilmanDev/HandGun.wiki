@@ -1,5 +1,4 @@
-
-![IMG_2420](https://user-images.githubusercontent.com/64097254/176823403-d9bde58a-68d4-4211-bbed-59c18f096a6d.png)
+![profile](https://user-images.githubusercontent.com/64097254/176874169-f963efbf-85fa-401a-a702-7385f4d6a054.png)
 
 
 # Hand Gun: Utilização de plataformas alternativas em Jogos Digitais
