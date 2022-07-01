@@ -1,3 +1,5 @@
+# [Repositório](https://github.com/lChilmanl/HandGun)
+
 * ## [Sobre o projeto](https://github.com/ChilmanDev/HandGun/wiki)
 * ## [Planejamento](https://github.com/ChilmanDev/HandGun/wiki/Planejamento)
   * Conceito
@@ -12,5 +14,3 @@
   * Análise do resultado
   * Sobre o repositório
   * Instruções do projeto e jogo
-
-# [Repositório](https://github.com/lChilmanl/HandGun)
