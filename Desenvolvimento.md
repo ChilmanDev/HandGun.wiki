@@ -246,6 +246,10 @@ Este algoritmo foi retirado diretamente do final que foi utilizado no projeto, a
 
 ## Aplicação real + Aduino IDE
 
+Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na massa. Primeiramente apenas experimentei um pouco com funções básicas do Arduino como utilização de botões e acender LEDs. Foi uma pequena experimentação principalmente para perder o medo de estragar alguma coisa e começar a me acostumar com os componentes.
+
+
+
 ## Unity
 
 ## Problemas
