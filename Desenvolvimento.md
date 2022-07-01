@@ -644,14 +644,18 @@ string[] data = message.Split(' ');
 A String que chega aqui não é aleatória nem criptografada, ela é a String que resulta de todos os Serial.print() que são feitos no código do Arduino que está na sessão [Captura de Dados do IMU](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#captura-dos-dados-do-imu) acima. Com esta interpretação da String feita, temos todos os dados necessários para controlar o jogo: Tracking dos 4 dedos, indicação de quando os botões de tiro e calibragem são pressionados e os 3 valores enviados pelo giroscópio. Agora é questão de tratar e usar esses dados.
 
 ### Animação dos dedos
-Para criar a animação da mão eu segui a parte inicial deste [vídeo](https://youtu.be/DxKWq7z4Xao)
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/DxKWq7z4Xao" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+Para criar a animação da mão eu segui a parte inicial deste [vídeo](https://youtu.be/DxKWq7z4Xao) que mostra a implementação de animação de mão para VR, porém como, assim como é demonstrado no vídeo, o controle da animação da mão pode ser feito por qualquer objeto, pois é apenas uma questão de alterar variáveis do Animator da mão. Usando isso eu utilizei os dados do tracking dos dedos para determinar se a variável de animação deveria ser 0, quando o dedo está esticado, ou 1, quando está dobrado.
 
 ### Mira
+A mira funciona com uma adaptação dos dados do giroscópio para uma variação 2D da posição da mão in-game.
+
+Quando o jogador está jogando a impressão é de que o jogo está de fato captando os movimentos da sua mão, em especial se estiver com o braço esticado. Porém na realidade o giroscópio não capta variação de movimento, mas sim variação de ângulo. De forma resumida o que eu fiz foi elevar a altura da mão quando o giroscópio é inclinado para cima e o contrário para baixo e a mesma lógica para inclinar para os lados. Fazer essa transformação com translação dentro do jogo é muito mais fácil de lidar do que realmente alterar o ângulo, porque, bom, ângulos são complicados e eu não sou bom com matemática desde o ensino médio.
+
+Dentro do jogo a câmera está posicionada próxima à posição que seria a sua cabeça, o que ajuda ainda mais na ilusão da captura de movimento. E com isso eu uso o sistema de Raycast da Unity para criar uma linha a partir da câmera, passando pela mão e continuando até acertar algo. Esse "algo" é o que vai ser atingido caso um disparo seja efetuado, criando assim a mira a partir do movimento da mão na vida real.
 
 #### Assistência de mira
+Em vez de usar a função comum de Raycast eu utilizei o SphereCast, que é uma variação, em vez de simplesmente verificar colisões nessa "linha perfeita" que é gerada ela também verifica por colisões em em raio em volta dessa linha, o jeito fácil de entender é que em vez de apenas verificar uma linha fina, o SphereCast verifica um cilidro e você pode definir o quão "grosso" esse cilindro é.
+Com essa função eu consigo criar uma assistência de mira, em que o jogador não tem de mirar perfeitamente no alvo, apenas próximo dele que a mira vai "grudar" no alvo.
 
 ###
 
