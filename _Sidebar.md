@@ -10,5 +10,5 @@
   * [Problemas](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#problemas)
 * ## [Resultado Final](https://github.com/ChilmanDev/HandGun/wiki/Resultado-Final)
   * [Análise do resultado](https://github.com/ChilmanDev/HandGun/wiki/Resultado-Final#análise-do-resultado)
-  * [Sobre o repositório]()
+  * [Sobre o repositório](https://github.com/ChilmanDev/HandGun/wiki/Resultado-Final#sobre-o-repositório)
   * [Instruções do projeto e jogo]()
