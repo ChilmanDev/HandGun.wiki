@@ -9,6 +9,8 @@ A fase inicial foi planejar o circuito e código que seria utilizado com o Ardui
 ![Hand Gun mk0](https://user-images.githubusercontent.com/64097254/176803423-967c8423-fcf1-4d92-8450-4db12e5431c0.png)
 
 A primeira versão, por mais que bem mais simples do que a final, se mostrou promissora, esta versão foi desenvolvida ainda durante a etapa de planejamento, por isso que contém os sensores flexíveis. Nesta versão minha única preocupação foi captar os dados dos sensores flexíveis, pois eu imaginava até então que o tracking dos dedos seriam uma das partes mais complexas.
+![Hand Gun mk0 - Serial Monitor](https://user-images.githubusercontent.com/64097254/176804050-22bdb312-be7d-409a-af0f-4ee5d1a1261d.png)
+
 
 ## Aplicação real + Aduino IDE
 
