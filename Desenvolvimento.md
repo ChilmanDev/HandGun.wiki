@@ -244,15 +244,27 @@ void shoot(bool v)
 
 Este algoritmo foi retirado diretamente do final que foi utilizado no projeto, apenas não possui as partes referentes à IMU(acelerômetro e giroscópio). Essa forma de comunicação em que cada componente de input representa uma parte da string enviada para o Serial Monitor é o padrão que foi utilizado no projeto, pois é a forma que o Ardity(plug-in utilizado na Unity) utiliza para "compreender" o Arduino.
 
+Segue a lista de componentes utilizados:
+* 1 x Arduino Nano IoT 33
+* 2 x Resístores de 1kΩ
+* 1 x Resístor de 220Ω
+* 1 x Transístor NPN
+* 1 x Motor de vibração de celular
+* 2 x Botões
+* 1 x LED Vermelho
+
+
 ## Aplicação real + Aduino IDE
 
 Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na massa. Primeiramente para utilizar o Arduino é necessário baixar a [Arduino IDE](https://www.arduino.cc/en/software), o que possibilita enviar o código para o Arduino para que então funcione. Com isso, apenas experimentei um pouco com funções básicas do Arduino como utilização de botões e acender LEDs. Foi uma pequena experimentação principalmente para perder o medo de estragar alguma coisa e começar a me acostumar com os componentes.
+
+Tanto essas experimentações como o resto do desenvolvimento da Hand Gun foi feito utilizando, além do Arduino, uma breadboard e itens de um kit iniciante de Arduino(componentes como jumpers, resístores de frequências variadas, botões, LEDs).
 
 Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma versão muito similar a essa, que mostrei no planejamento:
 
 ![dedos](https://user-images.githubusercontent.com/64097254/176812997-70e403fc-b47b-436e-9781-c142da5ffca6.png)
 
-A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com ela e levar até o ground do Arduino.
+A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com o papel e levar até o terra do Arduino.
 
 
 ## Unity
