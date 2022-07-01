@@ -282,6 +282,9 @@ Depois de diversos testes na tentativa de compreender o comportamento do IMU de 
 
 Depois de compreender essas limitações e encontrar uma forma de contornar os problemas eu acabei chegando no formato final, em que eu uso apenas os dados do giroscópio - que indica a variação de ângulo - para capturar o movimento da mão, vai ficar mais detalhado na sessão da [Unity](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#unity) em seguida.
 
+Por fim esta é a versão final do código que o Arduino utiliza:
+_muita coisa está comentada porque não tive tempo de limpar assim como indiquei no início da wiki_ 
+
 ## Unity
 
 ## Problemas
