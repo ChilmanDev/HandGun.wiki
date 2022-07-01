@@ -271,9 +271,9 @@ Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma vers
 
 A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com o papel e levar até o terra do Arduino, assim é possível usar apenas uma grande área de contato como terra de vários dedos.
 
-Em seguida complementei esta versão que possuía apenas o tracking dos dedos com dois botões que seriam utilizados para atirar e re-calibrar no futuro.
+Em seguida complementei esta versão que possuía apenas o tracking dos dedos com dois botões que seriam utilizados para atirar e re-calibrar no futuro. Junto disso fiz a implementação do motor de vibração e do LED para que ativem juntos quando o botão de tiro é pressionado.
 
-
+Agora mesmo tendo implementado apenas algumas funções as únicas coisas que faltam do lado do Arduino são a conexão WiFi, que não é essencial para o funcionamento, e a captura dos dados do IMU(acelerômetro e giroscópio).
 
 ## Unity
 
