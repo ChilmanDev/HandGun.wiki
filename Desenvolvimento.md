@@ -270,7 +270,7 @@ Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma vers
 ![dedos](https://user-images.githubusercontent.com/64097254/176812997-70e403fc-b47b-436e-9781-c142da5ffca6.png)
 
 
-![video1](https://user-images.githubusercontent.com/64097254/176819973-e728539a-849e-4e5d-92e2-1da54cdc12ae.mp4)
+https://user-images.githubusercontent.com/64097254/176819973-e728539a-849e-4e5d-92e2-1da54cdc12ae.mp4
 
 
 
