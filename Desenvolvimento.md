@@ -18,6 +18,8 @@ Esta etapa foi um sucesso. O modelo de circuito base foi desenvolvido e eu conse
 
 ### Circuito baseado na placa de pressão
 
+_Disponível [aqui](https://www.tinkercad.com/things/4X53ETH5Kkj)_
+
 ![Hand Gun mk0 1 - Gambiarra Edition](https://user-images.githubusercontent.com/64097254/176805473-732beb78-1216-490e-a2d5-f78b1d791c9e.png)
 
 ## Aplicação real + Aduino IDE
