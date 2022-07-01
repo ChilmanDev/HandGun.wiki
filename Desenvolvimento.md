@@ -681,7 +681,16 @@ Depois de todos esses problemas e aprendizado eu cheguei em uma versão funciona
 A última parte deste problema é o erro cumulativo que os dados do giroscópio possuem, rapidamente a sua mira fica desincronizada, para isso então eu recorri a orientação do meu professor, que me deu uma ótima ideia: O jogador vai ter um numero de tiros limitado(como se fosse munição), quando acabar ele deve recarregar. Então nesse momento o jogador deve posicionar sua mão no centro da sua visão e apertar o botão de recarregar. Nesse momento o jogo leva a posição da mão in-game para o meio também, assim re-sincronizando a mira. Não é uma aplicação perfeita, mas devido a situação foi um contorno do problema que resultou numa experiência interessante para o player.
 
 ### Conexão sem fio
+Um dos motivos de eu optar pelo modelo Nano IoT 33 foi a conexão sem fio nativa presente nele. Porém a versão final da Hand Gun necessita estar conectada direto no computador porque não consegui implementar essa função.
+
+Esse foi um problema causado mais pela minha falta de conhecimento, porque aparentemente eu tinha sim como ter colocado essa função no projeto, porém mesmo com bastante pesquisa e tentativas com diversos métodos não consegui fazer isso funcionar. As duas maiores dificuldades que me atrapalharam em conseguir deixar a Hand Gun sem fio foram o meu modelo que não possui tanta informação sobre o uso e o Ardity que não possui uma maneira direta de conexão sem fio, então a rota que eu teria que seguir para conectar o Arduino sem fio com a Unity seria enviar os dados para o computador, isso imprimir para o Serial Monitor e então a Unity poderia receber os dados.
+
+Esse problema não foi resolvido, foi uma das poucas coisas inicialmente planejadas que não chegou na versão final.
 
 ### Partículas
+Uma coisa bem menor, mas como fez parte do projeto achei interessante de citar é o pequeno "problema" que eu tive com o sistema de partículas. Se você testar o jogo, mesmo sem conectar um Arduino poderá ver que eu coloquei alguns efeitos, e mesmo que não tenham ficado maravilhosos serviram o propósito de diferencias os 2 tipos de alvo. Quando eu estava mexendo nessa parte eu também quis aplicar um Script de Outline nos alvos para indicar de maneira melhor qual alvo está "travado" na assistência de mira. O que aconteceu é que o Outline conflitou com o sistema de partículas o que deixava todos os efeitos em uma cor solida, a cor do Outline.
+
+Um problema bobo e menos importante, mas que fez parte do aprendizado.
 
 ### Estrutura do código
+Assim como deixei claro na página inicial desta wiki, os códigos não foram polidos nem comentados e a estrutura de código não foi consertada. O estado atual do projeto é a primeira versão funcional e que entrega o desejado para o jogador, olhando por trás dos panos existem partes de código e até scripts inteiros que não estão sendo utilizados, estruturas de código incoerente - tem dados similares seguindo caminhos diferentes - e outros problemas do tipo. Então não estranhe se você for revisar o funcionamento do jogo e ficar perdido.
