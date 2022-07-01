@@ -25,5 +25,11 @@ No [repositório](https://github.com/ChilmanDev/HandGun) estão presentes:
 Como o código está bagunçado e sem comentários além do jogo não possuir uma fase de tutorial existem algumas orientações que acho importante passar sobre Hand Gun.
 
 ### Projeto
+* Criação de fase: é simples e rápido para fazer a criação de uma nova fase.
+  * Duplique uma fase existente
+  * Substitua o arquivo de música - O GameObject que possui esse elemento vai estar nomeado algo como "xxxBPM - Nome da música"
+  * No componente Music preencha o BPM e duração em segundos da música.
+  * Para melhor resultado altere também o DelayStart no GameManager para que a música comece a tocar apenas quando os alvos alcançarem o portal que os ativa.
+
 
 ### Jogo
