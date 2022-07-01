@@ -1,4 +1,5 @@
-Este projeto foi 
+Este projeto foi muito interessante para mim, mesmo passando por bastante dificuldade para desenvolver algumas das funções e tendo algumas frustrações me diverti bastante trabalhando com uma tecnologia nova para mim. Como eu todo estou feliz com o processo e com o resultado final. Esta sessão possui algumas informações adicionais sobre Hand Gun assim como faz um fechamento desta wiki.
+
 ***
 
 ## Análise do resultado
