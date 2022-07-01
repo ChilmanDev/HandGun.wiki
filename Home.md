@@ -1,3 +1,7 @@
+
+![IMG_2424](https://user-images.githubusercontent.com/64097254/176823307-a4b40fca-9d2e-4394-9bc2-5c33f856adae.png)
+![IMG_2423](https://user-images.githubusercontent.com/64097254/176823314-382e5676-842c-4a2f-aa92-05ed82943ae6.png)
+
 # Hand Gun: Utilização de plataformas alternativas em Jogos Digitais
 
 Primeiramente gostaria de situar um pouco este projeto. HandGun, nome que dei apenas para referenciar o projeto, foi o projeto que desenvolvi para a disciplina acadêmica **Projetos de Jogos: Plataforma Alternativas** dentro do curso de **Jogos Digitais** na **Universidade do Vale do Rio dos Sinos - UNISINOS** na primeira metade de 2022 sob a orientação do professor **Fernando Pinho Marson**. O "desafio" que foi dado para toda a classe era desenvolver um jogo que justifique a utilização de uma plataforma/controle físico que também teria que ser desenvolvido. Para esse hardware fomos direcionados a preferenciar o uso de Arduinos como peça central.
