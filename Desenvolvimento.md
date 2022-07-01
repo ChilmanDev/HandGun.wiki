@@ -11,9 +11,42 @@ _Disponível [aqui](https://www.tinkercad.com/things/1nV3yoBIb2A)_
 ![Hand Gun mk0](https://user-images.githubusercontent.com/64097254/176803423-967c8423-fcf1-4d92-8450-4db12e5431c0.png)
 
 
-`fgj
-
-fg`
+`// C++ code
+//
+const int calibration = 2;
+const int ledC = 8;
+const int trigger = 4;
+const int ledT = 12;
+const int vibrator = 6;
+const int finger[4] = { A0, A1, A2, A3};
+int flexVal[4] = {0,0,0,0};
+void setup()
+{
+  Serial.begin(9600);
+  pinMode(calibration, INPUT_PULLUP);
+  pinMode(trigger, INPUT_PULLUP);
+  pinMode(ledC, OUTPUT);
+  pinMode(ledT, OUTPUT);  
+  pinMode(vibrator, OUTPUT);
+  digitalWrite(vibrator, 1000);
+}
+void loop()
+{
+  for(int i=0; i <4; i++){
+  	flexVal[i] = analogRead(finger[i]);
+    flexVal[i] = map(flexVal[i], 990, 1017, 0, 100);
+    Serial.print("Finger ");
+    Serial.print(i);
+    Serial.print(": ");
+    Serial.println(flexVal[i]);
+  }
+  if(digitalRead(calibration) == LOW) digitalWrite(ledC, HIGH);
+  else digitalWrite(ledC, LOW);
+  
+  if(digitalRead(trigger) == LOW) digitalWrite(ledT, HIGH);
+  else digitalWrite(ledT, LOW);
+  Serial.println("------------------");
+}`
 
 A primeira versão, por mais que bem mais simples do que a final, se mostrou promissora, esta versão foi desenvolvida ainda durante a etapa de planejamento, por isso que contém os sensores flexíveis. Nesta versão minha única preocupação foi captar os dados dos sensores flexíveis, pois eu imaginava até então que o tracking dos dedos seriam uma das partes mais complexas.
 
