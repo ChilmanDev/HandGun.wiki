@@ -34,7 +34,16 @@ Levando isso em consideração e, de novo, com a orientação do professor Ferna
 * Unidade de conexão WiFi nativa
 * Unidade IMU(acelerômetro + giroscópio) nativa
 
+### Tracking dos dedos
+Como eu estava na procura de uma solução simples e não tinha acesso a algo como a tecnologia de tracking de mão e dedos presente em algumas das grandes plataformas de VR, minha primeira opção foi utilizar sensores flexíveis.
 
+Esse tipo de sensor possui forma de uma pequena faixa e detecta com certa precisão o quão dobrado está. Por conta de como os dedos se movem, mesmo com apenas um desses sensores em cada dedo é possível reproduzir com bastante fidelidade a posição dos dedos, sem ser necessário um sensor para cada sessão do dedo. Inclusive por conta desse movimento do dedo existem tecnologias que utilizam apenas um fio colocado na ponta do dedo e roteado ao longo do dedo até o pulso para determinar a posição do dedo. Enquanto ambas opções tragam a maior precisão no tracking dos dedos, elas possuem alguns problemas. No caso dos sensores flexíveis o valor elevado e a dificuldade de encontrar fizeram essa opção ser desconsiderada. Já no caso do sistema de fios que teria de atuas junto de alguns potenciômetros, a dificuldade de montagem dessa "engenhoca" com as habilidades e recursos que tenho disponíveis fez com que eu também desconsiderasse a opção.
+
+Agora que eu havia averiguado as duas opções para tracking que eu já sabia que funcionam por ter visto ser utilizadas em outros projetos e acabei tendo de descartar ambas tive de partir para pesquisa de soluções alternativas. A primeira coisa que me ocorreu é que para este projeto eu não tinha necessidade de captar a posição exata dos dedos, apenas saber se eles estão fechados/dobrados ou abertos/esticados. Essa simples realização abriu uma grande quantidade de possibilidades. A primeira opção que pensei foi simplesmente um botão que seria apertado por cada dedo quando estivesse dobrado, mas como essa ideia não me agradou muito parti novamente para a pesquisa de outras opções. Depois de bastante procura acabei passando por um vídeo que ensinava a montar placas de pressão caseiras(não me pergunte como eu cheguei nisso, eu estava fundo no buraco da internet). O funcionamento dessas placas se baseia em abrir e fechar circuitos, assim como interruptores e botões funcionam, é bem simples: 
+* Primeiro fio deve ser conectado à fonte de energia(ou no nesse caso uma das portas digitais) e outro conectado no terra/negativo de um circuito(no caso do Arduino a porta Ground)
+* A outra ponta desses fios tem de ser conectada a uma folha de papel alumínio(ou seja desencapar a ponta para que o fio faça contado com a folha)
+* Quando essas 2 folhas fizerem contato o circuito passa a ser completo/fechado
+Usando esse conceito e aplicando na proporção da mão, é possível posicionar esses contatos de papel alumínio na ponta do dedo e na palma da mão para detectar quando o dedo está totalmente dobrado. 
 
 ## Gameplay
 Com esse conceito inicial tive de desenvolver os pontos principais do projeto:
