@@ -43,6 +43,7 @@ Agora que eu havia averiguado as duas opções para tracking que eu já sabia qu
 * Primeiro fio deve ser conectado à fonte de energia(ou no nesse caso uma das portas digitais) e outro conectado no terra/negativo de um circuito(no caso do Arduino a porta Ground)
 * A outra ponta desses fios tem de ser conectada a uma folha de papel alumínio(ou seja desencapar a ponta para que o fio faça contado com a folha)
 * Quando essas 2 folhas fizerem contato o circuito passa a ser completo/fechado
+
 Usando esse conceito e aplicando na proporção da mão, é possível posicionar esses contatos de papel alumínio na ponta do dedo e na palma da mão para detectar quando o dedo está totalmente dobrado. 
 
 ## Gameplay
