@@ -280,6 +280,8 @@ Primeiramente, para utilizar os dados do IMU é necessário baixar e incluir a b
 
 Depois de diversos testes na tentativa de compreender o comportamento do IMU de acordo com os dados que ele estava registrando, acabei me encontrando em uma situação problemática devido às limitações do modelo que eu escolhi. Para detalhes sobre os problemas e soluções acompanhe a sessão de [Problemas](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#problemas) no fim da página.
 
+Depois de compreender essas limitações e encontrar uma forma de contornar os problemas eu acabei chegando no formato final, em que eu uso apenas os dados do giroscópio - que indica a variação de ângulo - para capturar o movimento da mão, vai ficar mais detalhado na sessão da [Unity](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#unity) em seguida.
+
 ## Unity
 
 ## Problemas
