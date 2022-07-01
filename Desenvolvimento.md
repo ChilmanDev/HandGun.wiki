@@ -6,7 +6,7 @@ Depois de conseguir pensar em um projeto interessante e fazer a pesquisa necess�
 A fase inicial foi planejar o circuito e código que seria utilizado com o Arduino. Depois de explorar um pouco o Tinkercad e entender melhor como a plataforma e os componentes eletrônicos funcionam eu pude, depois de algumas tentativas fazer a primeira versão do circuito. 
 
 ### Primeiro circuito
-Disponível [aqui](https://www.tinkercad.com/things/1nV3yoBIb2A)
+_Disponível [aqui](https://www.tinkercad.com/things/1nV3yoBIb2A)_
 
 ![Hand Gun mk0](https://user-images.githubusercontent.com/64097254/176803423-967c8423-fcf1-4d92-8450-4db12e5431c0.png)
 
