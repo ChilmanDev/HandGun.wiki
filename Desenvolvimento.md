@@ -556,9 +556,12 @@ Assim, a parte física do projeto está feita! Agora partimos para a integraçã
 
 ## Unity
 
-Lembrando que tanto a Build quanto o Projetodo jogo estão disponíveis no [Repositório](https://github.com/ChilmanDev/HandGun)
+_Lembrando que tanto a Build quanto o Projeto do jogo estão disponíveis no [Repositório](https://github.com/ChilmanDev/HandGun)._
+
+Nesta sessão eu vou explicar de forma mais superficial o desenvolvimento do jogo dentro da Unity.
 
 ### Comunicação Arduino -> Unity
+Primeiro o mais importante para o projeto, para poder fazer um jogo que utiliza Arduino a Unity tem de entender o que o Arduino diz. Para isso eu utilizei o [Ardity](https://assetstore.unity.com/packages/tools/integration/ardity-arduino-unity-communication-made-easy-123819), que é um Plug-in/Asset disponível na Asset Store da Unity. O Ardity possui um setup muito simples, a forma mais fácil de começar é abrir uma das cenas de demonstração, recomendo a "JustRead", indicar a porta de comunicação no "SerialController"-essa porta é a mesma que aparece na Arduino IDE quando seu Arduino está conectado- e você já está pronto pra receber informações do Arduino.
 
 ### Animação dos dedos
 
