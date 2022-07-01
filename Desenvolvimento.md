@@ -614,6 +614,7 @@ public class SampleUserPolling_JustRead : MonoBehaviour
 
 Apenas com isso você passa a receber todas mensagens que o Arduino está mandando para o Serial Monitor na variável message, e para utilizar esses dados da forma que quiser basta utilizar a área "//Your code here", lembrando que essa mensagem que chega é uma grande String. No meu caso utilizei bastante o .Split() e .Parse() para lidar com a String de dados:
 ```
+//Your code here  
 string[] data = message.Split(' ');
 
 
@@ -640,6 +641,7 @@ string[] data = message.Split(' ');
                 gyro[2] = Single.Parse(data[8]);
             }
 ```
+A String que chega aqui não é aleatória nem criptografada, ela é a String que resulta de todos os Serial.print() que são feitos no código do Arduino que está 
 
 ### Animação dos dedos
 
