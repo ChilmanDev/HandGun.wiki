@@ -20,15 +20,15 @@ No início do desenvolvimento este projeto não estava planejado para ser public
 
 ## Sessões disponíveis:
 * ## [Planejamento](https://github.com/ChilmanDev/HandGun/wiki/Planejamento)
-  * [Conceito](https://github.com/ChilmanDev/HandGun/wiki/Planejamento#conceito)
-  * [Tecnologia](https://github.com/ChilmanDev/HandGun/wiki/Planejamento#tecnologia)
-  * [Gameplay](https://github.com/ChilmanDev/HandGun/wiki/Planejamento#gameplay)
+  * Conceito
+  * Tecnologia
+  * Gameplay
 * ## [Desenvolvimento](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento)
-  * [Tinkercad](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#tinkercad)
-  * [Aplicação real + Arduino IDE](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#aplicação-real--aduino-ide)
-  * [Unity](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#unity)
-  * [Problemas](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#problemas)
+  * Tinkercad
+  * Aplicação real + Arduino IDE
+  * Unity
+  * Problemas
 * ## [Resultado Final](https://github.com/ChilmanDev/HandGun/wiki/Resultado-Final)
   * Análise do resultado
   * Sobre o repositório
-  * Instruções do Jogo
+  * Instruções do projeto e jogo
