@@ -2,4 +2,8 @@ Depois de conseguir pensar em um projeto interessante e fazer a pesquisa necess�
 
 ***
 
-## Tinkercad
+## Análise do resultado
+
+## Sobre o repositório
+
+## Instruções do projeto e jogo
