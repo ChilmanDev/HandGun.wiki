@@ -1,9 +1,17 @@
-texto intro
+Depois de conseguir pensar em um projeto interessante e fazer a pesquisa necessária para comprovar, até um certo nível pelo menos, que é um projeto viável eu pude começar o desenvolvimento de fato do hardware e software necessários para alcançar o resultado esperado que foi definido pelo conceito e gameplay.
 
 ***
 
-## Progresso
+## Tinkercad
+A fase inicial foi planejar o circuito e código que seria utilizado com o Arduino. Depois de explorar um pouco o Tinkercad e entender melhor como a plataforma e os componentes eletrônicos funcionam eu pude, depois de algumas tentativas fazer a primeira versão do circuito. 
+
+### Primeiro circuito
+![Hand Gun mk0](https://user-images.githubusercontent.com/64097254/176803423-967c8423-fcf1-4d92-8450-4db12e5431c0.png)
+
+A primeira versão, por mais que bem mais simples do que a final, se mostrou promissora, esta versão foi desenvolvida ainda durante a etapa de planejamento, por isso que contém os sensores flexíveis.
+
+## Aplicação real + Aduino IDE
+
+## Unity
 
 ## Problemas
-
-## Soluções
