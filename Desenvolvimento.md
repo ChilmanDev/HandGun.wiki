@@ -563,6 +563,84 @@ Nesta sessão eu vou explicar de forma mais superficial o desenvolvimento do jog
 ### Comunicação Arduino -> Unity
 Primeiro o mais importante para o projeto, para poder fazer um jogo que utiliza Arduino a Unity tem de entender o que o Arduino diz. Para isso eu utilizei o [Ardity](https://assetstore.unity.com/packages/tools/integration/ardity-arduino-unity-communication-made-easy-123819), que é um Plug-in/Asset disponível na Asset Store da Unity. O Ardity possui um setup muito simples, a forma mais fácil de começar é abrir uma das cenas de demonstração, recomendo a "JustRead", indicar a porta de comunicação no "SerialController"-essa porta é a mesma que aparece na Arduino IDE quando seu Arduino está conectado- e você já está pronto pra receber informações do Arduino.
 
+Uma forma fácil de explicar é a partir de um dos códigos de exemplo disponibilizados  "SampleUserPolling_JustRead.cs":
+```
+/**
+ * Ardity (Serial Communication for Arduino + Unity)
+ * Author: Daniel Wilches <dwilches@gmail.com>
+ *
+ * This work is released under the Creative Commons Attributions license.
+ * https://creativecommons.org/licenses/by/2.0/
+ */
+
+using UnityEngine;
+using System.Collections;
+using System;
+
+/**
+ * Sample for reading using polling by yourself. In case you are fond of that.
+ */
+ 
+public class SampleUserPolling_JustRead : MonoBehaviour
+{
+    public SerialController serialController;
+
+    // Initialization
+    protected void Start()
+    {
+        serialController = GameObject.Find("SerialController").GetComponent<SerialController>();
+	}
+
+    // Executed each frame
+    void Update()
+    {
+        string message = serialController.ReadSerialMessage();
+
+        if (message == null)
+            return;
+
+        // Check if the message is plain data or a connect/disconnect event.
+        if (ReferenceEquals(message, SerialController.SERIAL_DEVICE_CONNECTED))
+            Debug.Log("Connection established");
+        else if (ReferenceEquals(message, SerialController.SERIAL_DEVICE_DISCONNECTED))
+            Debug.Log("Connection attempt failed or disconnection detected");
+        else
+        {
+            //Your code here           
+        }
+    }
+}
+```
+
+Apenas com isso você passa a receber todas mensagens que o Arduino está mandando para o Serial Monitor na variável message, e para utilizar esses dados da forma que quiser basta utilizar a área "//Your code here", lembrando que essa mensagem que chega é uma grande String. No meu caso utilizei bastante o .Split() e .Parse() para lidar com a String de dados:
+```
+string[] data = message.Split(' ');
+
+
+            if(data[0].Length > 0)
+            {            
+                finger[0] = (data[0] == "CLOSED") ? true : false;
+                finger[1] = (data[1] == "CLOSED") ? true : false;
+                finger[2] = (data[2] == "CLOSED") ? true : false;
+                finger[3] = (data[3] == "CLOSED") ? true : false;
+            }
+
+            if(data.Length >= 5)
+            {
+                trigger = (data[4] == "FIRE") ? true : false;
+
+                reload = (data[5] == "RELOAD") ? true : false;
+                
+            }
+
+            if(data.Length >= 7)
+            {
+                gyro[0] = Single.Parse(data[6]);
+                gyro[1] = Single.Parse(data[7]);
+                gyro[2] = Single.Parse(data[8]);
+            }
+```
+
 ### Animação dos dedos
 
 ### Mira
