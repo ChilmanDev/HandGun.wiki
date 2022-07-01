@@ -2,12 +2,8 @@ texto intro
 
 ***
 
-## Conceito
+## Progresso
 
+## Problemas
 
-### Arduino - Cérebro
-
-
-### Tracking dos dedos
-
-## Gameplay
+## Soluções
