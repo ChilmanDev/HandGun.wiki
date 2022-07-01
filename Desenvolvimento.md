@@ -250,7 +250,9 @@ Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na 
 
 Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma versão muito similar a essa, que mostrei no planejamento:
 
-![dedos1](https://user-images.githubusercontent.com/64097254/176812190-36d0e150-8bbb-4de8-81fa-b1f1e61f6537.JPG) ![dedos2](https://user-images.githubusercontent.com/64097254/176812191-e6ef5250-998d-4b3e-9b7d-354ebbdb2966.JPG)
+
+
+![dedos](https://user-images.githubusercontent.com/64097254/176812997-70e403fc-b47b-436e-9781-c142da5ffca6.png)
 
 
 
