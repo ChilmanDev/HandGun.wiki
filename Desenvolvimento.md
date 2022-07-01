@@ -16,6 +16,10 @@ A primeira versão, por mais que bem mais simples do que a final, se mostrou pro
 
 Esta etapa foi um sucesso. O modelo de circuito base foi desenvolvido e eu consegui captar os dados do sensor flexível com um algoritmo simples.
 
+### Circuito baseado na placa de pressão
+
+![Hand Gun mk0 1 - Gambiarra Edition](https://user-images.githubusercontent.com/64097254/176805473-732beb78-1216-490e-a2d5-f78b1d791c9e.png)
+
 ## Aplicação real + Aduino IDE
 
 ## Unity
