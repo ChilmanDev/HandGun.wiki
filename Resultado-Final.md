@@ -25,11 +25,23 @@ No [repositório](https://github.com/ChilmanDev/HandGun) estão presentes:
 Como o código está bagunçado e sem comentários além do jogo não possuir uma fase de tutorial existem algumas orientações que acho importante passar sobre Hand Gun.
 
 ### Projeto
+* Input de Arduino ou de Mouse: o projeto suporta utilizar o teclado na fase para comandar o jogo, selecionar o tipo de Input é simples
+  * Encontre o objeto RighHandController na cena da fase
+  * Este possui um componente ArduinoController e KeyboardController, faça questão de deixar apenas o desejado ativo. Deixando o KeyboardController ativo e o ArduinoController desativado faz o jogo funcionar inteiramente por teclado, o contrário é o setup padrão por Arduino
+    * Controlando pelo teclado WASD ou setas controlam a posição da mão, E atira, R recarrega e as letras UIOP permitem fechar os dedos da mão.
 * Criação de fase: é simples e rápido para fazer a criação de uma nova fase.
   * Duplique uma fase existente
-  * Substitua o arquivo de música - O GameObject que possui esse elemento vai estar nomeado algo como "xxxBPM - Nome da música"
+  * Substitua o arquivo de música - O GameObject que possui esse elemento vai estar nomeado algo como "100BPM - Nome da música"
   * No componente Music preencha o BPM e duração em segundos da música.
+  * No GameManager selecione a dificuldade desejada
   * Para melhor resultado altere também o DelayStart no GameManager para que a música comece a tocar apenas quando os alvos alcançarem o portal que os ativa.
 
-
 ### Jogo
+Existem algumas coisa que não são explicadas dentro do jogo que são importantes para que você consiga jogar
+* Tipos de disparo:
+  * Durante uma fase você verá 2 tipos de alvo, um pegando fogo e outro com raios. Para destruí-los você deve atirar neles com o mesmo tipo de efeito
+  * Fazer uma pose de arma com a mão(Indicador e Médio esticados e Anelar e Mínimo dobrados) sua mão passa a ter o efeito de fogo(ele aparece visualmente para deixar claro), quando sua mão está nessa pose você consegue destruir os alvos em chamas 
+  * Fazer uma pose de soco com a mão(4 dedos dobrados) sua mão fica "energizada"(aparece visualmente para deixar claro), quando a sua mão está nessa pose você consegue destruir os alvos cheios de raios 
+* Cargas/Munição:
+  * Você tem 3 cargas de "feitiço/munição", quando elas acabam seus disparos não são mais contabilizados
+  * Atirar "no nada" ou usar o tipo de tiro errado num alvo gasta uma carga
