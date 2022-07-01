@@ -255,7 +255,7 @@ Segue a lista de componentes utilizados:
 * 1 x LED Vermelho
 * 1 x Breadboard Half-size
 ```
-Lembrando que não estão inclusos jumpers, os mecanismos de tracking dos dedes nem nenhum dos materiais para montagem estrutural da luva. 
+Lembrando que não estão inclusos jumpers, os mecanismos de tracking dos dedos nem nenhum dos materiais para montagem estrutural da luva. 
 
 ## Aplicação real + Aduino IDE
 
@@ -267,8 +267,9 @@ Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma vers
 
 ![dedos](https://user-images.githubusercontent.com/64097254/176812997-70e403fc-b47b-436e-9781-c142da5ffca6.png)
 
-A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com o papel e levar até o terra do Arduino.
+A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com o papel e levar até o terra do Arduino, assim é possível usar apenas uma grande área de contato como terra de vários dedos.
 
+Em seguida complementei esta versão que possuía apenas o tracking dos dedos com dois botões que seriam utilizados para atirar e re-calibrar no futuro.
 
 ## Unity
 
