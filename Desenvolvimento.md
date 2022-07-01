@@ -1,7 +1,10 @@
 Depois de conseguir pensar em um projeto interessante e fazer a pesquisa necessária para comprovar, até um certo nível pelo menos, que é um projeto viável eu pude começar o desenvolvimento de fato do hardware e software necessários para alcançar o resultado esperado que foi definido pelo conceito e gameplay.
 
 Esta é uma sessão longa então aqui vocÊ pode saltar direto para a parte desejada:
-
+  * [Tinkercad](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#tinkercad)
+  * [Aplicação real + Arduino IDE](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#aplicação-real--aduino-ide)
+  * [Unity](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#unity)
+  * [Problemas](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#problemas)
 ***
 
 ## Tinkercad
