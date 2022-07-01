@@ -47,7 +47,11 @@ Agora que eu havia averiguado as duas opções para tracking que eu já sabia qu
 Usando esse conceito e aplicando na proporção da mão, é possível posicionar esses contatos de papel alumínio na ponta do dedo e na palma da mão para detectar quando o dedo está totalmente dobrado. 
 
 ## Gameplay
-Com esse conceito inicial tive de desenvolver os pontos principais do projeto:
+Baseado no conceito e nas funções já indicadas que o jogo vai ter, foi possível pensar nas mecânicas de jogo:
 * O sistema de pontuação e fase no geral seria similar ao de Beat Saber, que é bem padrão para qualquer jogo de ritmo
 * A mira desta "arma" seria feita com a mão acompanhando o movimento assim como os controles de VR fazem, e além disso todas outras funções e botões seriam colocadas nesse controle em forma de luva o que retrata muito bem o que a Power Glove fazia, assim como sua estética
-* Fazer tracking da posição dos dedos para que os disparos tivessem uma variação de acordo com a pose que esteja sendo feita com a mão. Para destruir os alvos deve ser usado o tipo de disparo correto
+* As fases tem número e frequência de obstáculos diferentes - baseado na música de fundo da fase
+* Os obstáculos spawnam aleatoriamente em uma das posições predeterminadas, sempre da mesma distância do player
+* O disparo é efetuado com um simples botão
+* Variação dos alvos: para destuir um alvo deve ser utilizado um tipo de disparo correto, que é indicado pelo visual dele
+* Para disparar tipos de tiros diferentes é utilizado o tracking dos dedos, que em conjunto formam uma pose da mão. Certas poses permitem disparar os tipos de disparos necessários para destruir os alvos 
