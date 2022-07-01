@@ -253,7 +253,9 @@ Segue a lista de componentes utilizados:
 * 1 x Motor de vibração de celular
 * 2 x Botões
 * 1 x LED Vermelho
+* 1 x Breadboard Half-size
 ```
+Lembrando que não estão inclusos jumpers, os mecanismos de tracking dos dedes nem nenhum dos materiais para montagem estrutural da luva. 
 
 ## Aplicação real + Aduino IDE
 
