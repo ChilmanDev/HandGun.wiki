@@ -245,6 +245,7 @@ void shoot(bool v)
 Este algoritmo foi retirado diretamente do final que foi utilizado no projeto, apenas não possui as partes referentes à IMU(acelerômetro e giroscópio). Essa forma de comunicação em que cada componente de input representa uma parte da string enviada para o Serial Monitor é o padrão que foi utilizado no projeto, pois é a forma que o Ardity(plug-in utilizado na Unity) utiliza para "compreender" o Arduino.
 
 Segue a lista de componentes utilizados:
+```
 * 1 x Arduino Nano IoT 33
 * 2 x Resístores de 1kΩ
 * 1 x Resístor de 220Ω
@@ -252,7 +253,7 @@ Segue a lista de componentes utilizados:
 * 1 x Motor de vibração de celular
 * 2 x Botões
 * 1 x LED Vermelho
-
+```
 
 ## Aplicação real + Aduino IDE
 
