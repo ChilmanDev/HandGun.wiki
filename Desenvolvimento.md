@@ -261,7 +261,7 @@ Lembrando que não estão inclusos jumpers, os mecanismos de tracking dos dedos 
 
 Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na massa. Primeiramente para utilizar o Arduino é necessário baixar a [Arduino IDE](https://www.arduino.cc/en/software), o que possibilita enviar o código para o Arduino para que então funcione. Com isso, apenas experimentei um pouco com funções básicas do Arduino como utilização de botões e acender LEDs. Foi uma pequena experimentação principalmente para perder o medo de estragar alguma coisa e começar a me acostumar com os componentes.
 
-![IMG_2235](https://user-images.githubusercontent.com/64097254/176819014-44d92b69-73bf-446f-9dce-db66a0a80aa9.png)
+![IMG_2235-2](https://user-images.githubusercontent.com/64097254/176872489-8fabcf9f-b1d4-4a6e-9345-2d985201567f.png)
 
 Tanto essas experimentações como o resto do desenvolvimento da Hand Gun foi feito utilizando, além do Arduino, uma breadboard e itens de um kit iniciante de Arduino(componentes como jumpers, resístores de frequências variadas, botões, LEDs).
 
