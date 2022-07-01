@@ -139,6 +139,16 @@ void loop()
 
 Também começam a aparecer mais componentes responsáveis pelo feedback para o player. Já na primeira versão eu havia colocado o motor de vibração mas não estava funcional, já nesta um dos botões ativa o motor e uma buzina. Ainda, eram apenas alguns testes que eu estava realizando.
 
+### Circuito final
+
+_Disponível [aqui](https://www.tinkercad.com/things/lKDgGzGBIVR)_
+
+O terceiro e último modelo de circuito foi criado na verdade apenas após a finalização do projeto, já que a partir do modelo base que o segundo circuito me ofereceu eu passei a testar muito mais diretamente com o Arduino físico e desenvolvendo o software no Arduino IDE.
+
+![Hand Gun mk1 - Gambiarra Edition](https://user-images.githubusercontent.com/64097254/176808364-96858a7b-4bc7-4f91-9366-3d1b3f814807.png)
+
+Essa versão agora já mais "legível" foi o modelo final que representa a montagem da Hand Gun.
+
 ## Aplicação real + Aduino IDE
 
 ## Unity
