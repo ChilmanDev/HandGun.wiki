@@ -248,6 +248,10 @@ Este algoritmo foi retirado diretamente do final que foi utilizado no projeto, a
 
 Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na massa. Primeiramente apenas experimentei um pouco com funções básicas do Arduino como utilização de botões e acender LEDs. Foi uma pequena experimentação principalmente para perder o medo de estragar alguma coisa e começar a me acostumar com os componentes.
 
+Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma versão muito similar a essa, que mostrei no planejamento:
+
+![dedos1](https://user-images.githubusercontent.com/64097254/176812190-36d0e150-8bbb-4de8-81fa-b1f1e61f6537.JPG) ![dedos2](https://user-images.githubusercontent.com/64097254/176812191-e6ef5250-998d-4b3e-9b7d-354ebbdb2966.JPG)
+
 
 
 ## Unity
