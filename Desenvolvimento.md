@@ -147,7 +147,102 @@ O terceiro e último modelo de circuito foi criado na verdade apenas após a fin
 
 ![Hand Gun mk1 - Gambiarra Edition](https://user-images.githubusercontent.com/64097254/176808364-96858a7b-4bc7-4f91-9366-3d1b3f814807.png)
 
-Essa versão agora já mais "legível" foi o modelo final que representa a montagem da Hand Gun.
+Essa versão agora já mais "legível" foi o modelo final que representa a montagem da Hand Gun. A breadboard menor na parte inferior é está como representação do mecanismo de tracking dos dedos, infelizmente não tem uma forma ideal de traduzir isso para o Tinkercad e não tive tempo de fazer um montagem para isso. Além disso temos o algoritmo:
+
+```
+const int vibrator = 12;
+const int trigger = 11;
+const int reload = 10;
+const int led = 2;
+
+const int finger[4] = { 6, 7, 8, 9};
+
+bool on = false;
+bool pressed = false;
+
+
+void setup() {
+  // put your setup code here, to run once:
+  Serial.begin(9600);
+
+  pinMode(vibrator, OUTPUT);
+  pinMode(trigger, INPUT_PULLUP);
+  pinMode(reload, INPUT_PULLUP);
+  pinMode(led, OUTPUT);
+
+  pinMode(finger[0], INPUT_PULLUP);
+  pinMode(finger[1], INPUT_PULLUP);  
+  pinMode(finger[2], INPUT_PULLUP);  
+  pinMode(finger[3], INPUT_PULLUP);  
+
+  
+}
+
+void loop() {  
+
+    fingers();
+    
+    buttons();
+
+    Serial.println(' ');
+}
+
+
+void toogle(){
+  on = !on;
+}
+
+void fingers(){
+  for(int i=0; i<4; i++){
+    if(digitalRead(finger[i]) == LOW){  
+      Serial.print("CLOSED");    
+    }
+    else{
+      Serial.print("OPEN");
+    }
+    Serial.print(' ');
+  }
+}
+
+void buttons(){
+  if(digitalRead(trigger) == LOW){
+    Serial.print("FIRE");
+    shoot(true);
+  }
+  else{
+    Serial.print("OFF");
+    shoot(false);
+  }
+
+  Serial.print(" ");
+  
+  if(digitalRead(reload) == LOW){
+    Serial.print("RELOAD");
+  }
+  else{
+    Serial.print("OFF");
+  }
+
+  Serial.print(" ");
+}
+
+void shoot(bool v)
+{
+  if(v)
+  {
+    digitalWrite(vibrator, HIGH);
+    digitalWrite(led, HIGH);
+  }
+  else 
+  {
+    digitalWrite(vibrator, LOW);
+    digitalWrite(led, LOW);
+  }
+   
+}
+```
+
+Este algoritmo foi retirado diretamente do final que foi utilizado no projeto, apenas não possui as partes referentes à IMU(acelerômetro e giroscópio). Essa forma de comunicação em que cada componente de input representa uma parte da string enviada para o Serial Monitor é o padrão que foi utilizado no projeto, pois é a forma que o Ardity(plug-in utilizado na Unity) utiliza para "compreender" o Arduino.
 
 ## Aplicação real + Aduino IDE
 
