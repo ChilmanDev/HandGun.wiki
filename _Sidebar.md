@@ -11,4 +11,4 @@
 * ## [Resultado Final](https://github.com/ChilmanDev/HandGun/wiki/Resultado-Final)
   * Análise do resultado
   * Sobre o repositório
-  * Instruções do Jogo
+  * Instruções do projeto e jogo
