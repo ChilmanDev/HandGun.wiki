@@ -282,7 +282,7 @@ Depois de diversos testes na tentativa de compreender o comportamento do IMU de 
 
 Depois de compreender essas limitações e encontrar uma forma de contornar os problemas eu acabei chegando no formato final, em que eu uso apenas os dados do giroscópio - que indica a variação de ângulo - para capturar o movimento da mão, vai ficar mais detalhado na sessão da [Unity](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#unity) em seguida.
 
-Por fim esta é a versão final do código que o Arduino utiliza, também disponível [aqui](https://github.com/ChilmanDev/HandGun/blob/main/Arduino%20IDE%20-%20Sketches/HandGun%20mk0.1.ino) no repositório:
+Esta é a versão final do código que o Arduino utiliza, também disponível [aqui](https://github.com/ChilmanDev/HandGun/blob/main/Arduino%20IDE%20-%20Sketches/HandGun%20mk0.1.ino) no repositório:
 
 _muita coisa está comentada porque não tive tempo de limpar assim como indiquei no início da wiki_ 
 
@@ -538,8 +538,34 @@ void shoot(bool v)
 }
 ```
 
+### Montagem da luva
+Com toda parte funcional da Hand Gun em ordem a última coisa a fazer é montar os componentes na luva. Novamente, existem muitas formas diferentes de fazer isso. No meu caso, eu combinei os componentes que eu tinha por conta do kit iniciante com itens disponíveis em casa. 
 
+Por conta da quantidade de testes eu eu sabia que estavam por vir além da quantidade de versões diferentes que eu imaginei que teria de fazer até chegar numa que ficasse satisfeito eu optei por fazer a Hand Gun de forma "modular". Em vez de fixar os componentes à luva e vestir tudo de uma vez, eu coloco a luva apenas para proteger a mão e então acoplo os componentes com fios elásticos e conecto todos os cabos necessários. 
+
+Eu acabei dividindo em duas partes: os inputs que ficam na palma da mão e a breadboard com o Arduino no topo da mão.
+
+
+![IMG_2415](https://user-images.githubusercontent.com/64097254/176829868-81feeeea-7814-452f-a320-a03965dbeadb.png)
+
+![IMG_2411](https://user-images.githubusercontent.com/64097254/176829742-5cf6e7a4-3701-4271-8ff3-2f35b30f0a77.png)
+
+Como é possível ver, eu utilizei uma simples caixa de doce para servir de base para a parte dos inputs. Nela eu posicionei o botão de tiro e de re-calibragem, o motor de vibração - esse fica no lado de "dentro" em contato com a palma da mão -, o LED e o terra que completa o mecanismo de tracking dos dedos. Sobre esse último, inicialmente eu tinha apenas a faixa de papel alumínio para fazer o contato com os dedos, asism como indiquei que pode ser feito, porém depois fiz a troca por uma chave de tamanho muito adequado que se mostrou ter um melhor contato.
+
+Assim, a parte física do projeto está feita! Agora partimos para a integração disso com um jogo.
 
 ## Unity
+
+Lembrando que tanto a Build quanto o Projetodo jogo estão disponíveis no [Repositório](https://github.com/ChilmanDev/HandGun)
+
+### Comunicação Arduino -> Unity
+
+### Animação dos dedos
+
+### Mira
+
+#### Assistência de mira
+
+###
 
 ## Problemas
