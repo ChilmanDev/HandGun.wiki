@@ -275,6 +275,11 @@ Em seguida complementei esta versão que possuía apenas o tracking dos dedos co
 
 Agora mesmo tendo implementado apenas algumas funções as únicas coisas que faltam do lado do Arduino são a conexão WiFi, que não é essencial para o funcionamento, e a captura dos dados do IMU(acelerômetro e giroscópio).
 
+### Captura dos dados do IMU
+Primeiramente, para utilizar os dados do IMU é necessário baixar e incluir a biblioteca [Arduino_LSM6DS3](https://www.arduino.cc/reference/en/libraries/arduino_lsm6ds3/). Importante citar que essa é a biblioteca necessária no caso do modelo de Arduino que eu utilizei neste projeto, Nano IoT 33, se você estiver usando outro modelo com IMU nativo ou estiver usando um módulo de acelerômetro e giroscópio independente a biblioteca necessária vai ser diferente.
+
+Depois de diversos testes na tentativa de compreender o comportamento do IMU de acordo com os dados que ele estava registrando, acabei me encontrando em uma situação problemática devido às limitações do modelo que eu escolhi. Para detalhes sobre os problemas e soluções acompanhe a sessão de [Problemas](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#problemas) no fim da página.
+
 ## Unity
 
 ## Problemas
