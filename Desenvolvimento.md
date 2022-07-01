@@ -77,7 +77,65 @@ _Disponível [aqui](https://www.tinkercad.com/things/4X53ETH5Kkj)_
 
 ![Hand Gun mk0 1 - Gambiarra Edition](https://user-images.githubusercontent.com/64097254/176805473-732beb78-1216-490e-a2d5-f78b1d791c9e.png)
 
-Este circuito foi o a adaptação que eu fiz depois da etapa de planejamento, agora considerando o mecanismo dos pedaços de papel alumínio nos dedos. Infelizmente esse modelo acabou ficando confuso pelo roteamento de cabos na breadboard, mas assim como o primeiro serviu como uma prova de conceito mais do que qualquer outra coisa. Os cabos rosas representam a ação de dobrar o dedo e fechar o circuito. É interessante apontar que a parte do algoritmo que diz respeito ao tracking dos dedos foi a mesma utilizada no código final, pois mesmo sendo simples era toda a informação necessária.
+Este circuito foi o a adaptação que eu fiz depois da etapa de planejamento, agora considerando o mecanismo dos pedaços de papel alumínio nos dedos. Infelizmente esse modelo acabou ficando confuso pelo roteamento de cabos na breadboard, mas assim como o primeiro serviu como uma prova de conceito mais do que qualquer outra coisa. Os cabos rosas representam a ação de dobrar o dedo e fechar o circuito.
+```
+// C++ code
+//
+const int calibration = 4;
+
+const int trigger = 7;
+
+const int vibrator = 3;
+
+const int finger[4] = { 12, 11, 10, 9};
+
+void setup()
+{
+  Serial.begin(9600);
+  
+  pinMode(calibration, INPUT_PULLUP);
+  pinMode(trigger, INPUT_PULLUP);
+  
+  pinMode(finger[0], INPUT_PULLUP);
+  pinMode(finger[1], INPUT_PULLUP);
+  pinMode(finger[2], INPUT_PULLUP);
+  pinMode(finger[3], INPUT_PULLUP);
+ 
+  
+  pinMode(vibrator, OUTPUT);
+  
+  //digitalWrite(vibrator, 1000);
+  
+}
+
+void loop()
+{
+  
+  for(int i=0; i <4; i++){
+    Serial.print("Finger ");
+    Serial.print(i);
+    Serial.print(": ");
+    if(digitalRead(finger[i]) == LOW){
+    	Serial.println("CLOSED");
+    }
+    else{
+      Serial.println("OPEN");
+    }
+  }  
+  
+  if(digitalRead(trigger) == LOW) {
+    Serial.println("Triger Pressed");
+    digitalWrite(vibrator, HIGH);
+  }
+  else digitalWrite(vibrator, LOW);
+  if(digitalRead(calibration) == LOW) Serial.println("Calibration Pressed");
+  
+  
+  Serial.println("------------------");
+}
+```
+
+É interessante apontar que a parte do algoritmo que diz respeito ao tracking dos dedos foi a mesma utilizada no código final, pois mesmo sendo simples era toda a informação necessária.
 
 Também começam a aparecer mais componentes responsáveis pelo feedback para o player. Já na primeira versão eu havia colocado o motor de vibração mas não estava funcional, já nesta um dos botões ativa o motor e uma buzina. Ainda, eram apenas alguns testes que eu estava realizando.
 
