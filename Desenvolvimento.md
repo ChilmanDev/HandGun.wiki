@@ -261,15 +261,24 @@ Lembrando que não estão inclusos jumpers, os mecanismos de tracking dos dedos 
 
 Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na massa. Primeiramente para utilizar o Arduino é necessário baixar a [Arduino IDE](https://www.arduino.cc/en/software), o que possibilita enviar o código para o Arduino para que então funcione. Com isso, apenas experimentei um pouco com funções básicas do Arduino como utilização de botões e acender LEDs. Foi uma pequena experimentação principalmente para perder o medo de estragar alguma coisa e começar a me acostumar com os componentes.
 
+![IMG_2235](https://user-images.githubusercontent.com/64097254/176819014-44d92b69-73bf-446f-9dce-db66a0a80aa9.png)
+
 Tanto essas experimentações como o resto do desenvolvimento da Hand Gun foi feito utilizando, além do Arduino, uma breadboard e itens de um kit iniciante de Arduino(componentes como jumpers, resístores de frequências variadas, botões, LEDs).
 
 Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma versão muito similar a essa, que mostrei no planejamento:
 
 ![dedos](https://user-images.githubusercontent.com/64097254/176812997-70e403fc-b47b-436e-9781-c142da5ffca6.png)
 
+
+https://user-images.githubusercontent.com/64097254/176819973-e728539a-849e-4e5d-92e2-1da54cdc12ae.mp4
+
+
+
 A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com o papel e levar até o terra do Arduino, assim é possível usar apenas uma grande área de contato como terra de vários dedos.
 
 Em seguida complementei esta versão que possuía apenas o tracking dos dedos com dois botões que seriam utilizados para atirar e re-calibrar no futuro.
+
+
 
 ## Unity
 
