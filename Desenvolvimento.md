@@ -22,6 +22,8 @@ _Disponível [aqui](https://www.tinkercad.com/things/4X53ETH5Kkj)_
 
 ![Hand Gun mk0 1 - Gambiarra Edition](https://user-images.githubusercontent.com/64097254/176805473-732beb78-1216-490e-a2d5-f78b1d791c9e.png)
 
+Este circuito foi o a adaptação que eu fiz depois da etapa de planejamento, agora considerando o mecanismo dos pedaços de papel alumínio nos dedos. Infelizmente esse modelo acabou ficando confuso pelo roteamento de cabos na breadboard, mas assim como o primeiro serviu como uma prova de conceito mais do que qualquer outra coisa. Os cabos rosas representam a ação de dobrar o dedo e fechar o circuito. É interessante apontar que a parte do algoritmo que diz respeito ao tracking dos dedos foi a mesma utilizada no código final, pois mesmo sendo simples era toda a informação necessária. Também 
+
 ## Aplicação real + Aduino IDE
 
 ## Unity
