@@ -550,7 +550,7 @@ Eu acabei dividindo em duas partes: os inputs que ficam na palma da mão e a bre
 
 ![IMG_2411](https://user-images.githubusercontent.com/64097254/176829742-5cf6e7a4-3701-4271-8ff3-2f35b30f0a77.png)
 
-Como é possível ver, eu utilizei uma simples caixa de doce para servir de base para a parte dos inputs. Nela eu posicionei o botão de tiro e de re-calibragem, o motor de vibração - esse fica no lado de "dentro" em contato com a palma da mão -, o LED e o terra que completa o mecanismo de tracking dos dedos. Sobre esse último, inicialmente eu tinha apenas a faixa de papel alumínio para fazer o contato com os dedos, asism como indiquei que pode ser feito, porém depois fiz a troca por uma chave de tamanho muito adequado que se mostrou ter um melhor contato.
+Como é possível ver, eu utilizei uma simples caixa de doce para servir de base para a parte dos inputs. Nela eu posicionei o botão de tiro e de re-calibragem, o motor de vibração - esse fica no lado de "dentro" em contato com a palma da mão -, o LED e o terra que completa o mecanismo de tracking dos dedos. Sobre esse último, inicialmente eu tinha apenas a faixa de papel alumínio para fazer o contato com os dedos, assim como indiquei que pode ser feito, porém depois fiz a troca por uma chave de tamanho muito adequado que se mostrou ter um melhor contato.
 
 Assim, a parte física do projeto está feita! Agora partimos para a integração disso com um jogo.
 
@@ -654,9 +654,24 @@ Quando o jogador está jogando a impressão é de que o jogo está de fato capta
 Dentro do jogo a câmera está posicionada próxima à posição que seria a sua cabeça, o que ajuda ainda mais na ilusão da captura de movimento. E com isso eu uso o sistema de Raycast da Unity para criar uma linha a partir da câmera, passando pela mão e continuando até acertar algo. Esse "algo" é o que vai ser atingido caso um disparo seja efetuado, criando assim a mira a partir do movimento da mão na vida real.
 
 #### Assistência de mira
-Em vez de usar a função comum de Raycast eu utilizei o SphereCast, que é uma variação, em vez de simplesmente verificar colisões nessa "linha perfeita" que é gerada ela também verifica por colisões em em raio em volta dessa linha, o jeito fácil de entender é que em vez de apenas verificar uma linha fina, o SphereCast verifica um cilidro e você pode definir o quão "grosso" esse cilindro é.
+Em vez de usar a função comum de Raycast eu utilizei o SphereCast, que é uma variação, em vez de simplesmente verificar colisões nessa "linha perfeita" que é gerada ela também verifica por colisões em em raio em volta dessa linha, o jeito fácil de entender é que em vez de apenas verificar uma linha fina, o SphereCast verifica um cilindro e você pode definir o quão "grosso" esse cilindro é.
 Com essa função eu consigo criar uma assistência de mira, em que o jogador não tem de mirar perfeitamente no alvo, apenas próximo dele que a mira vai "grudar" no alvo.
 
-###
+### Música
+A música de cada fase é o determinante da dificuldade e variedade. O sistema que eu criei spawna alvos em qualquer uma das 4 posições predeterminadas numa frequência referente ao BPM da música. Existem 3 dificuldades(Fácil, Médio, Difícil), o jeito que a dificuldade interage com a frequência de alvos é o seguinte: no modo difícil todo bit da música um alvo é spawnado, no médio a cada 2 bits e no fácil a cada 3. Não é um ótimo sistema para criar fases divertidas como a criação de fases de Beat Saber que permite criar todo o padrão e criar alvos no momento desejado, porém como o foco do projeto era a integração com Arduino e não o jogo em si, resolvi que não tinha sentido investir o tempo necessário para fazer um sistema melhor. Esse sistema de fase possibilita criar várias fases rapidamente que possuem um grau considerável de variação, portanto considerei suficiente para o projeto.
 
 ## Problemas
+Ao longo desta sessão eu falei sobre o desenvolvimento e a forma final que decidi implementar as diversas mecânicas e integrações necessárias. Porém o que eu deixei de fora foram a maioria dos problemas que ocorreram no meio do caminho, as versões que não funcionaram e coisas que acabaram não chegando no resultado final por um motivo ou outro. Então como é claro que todo projeto, ainda mais quando feito com uma tecnologia nova vem carregado de problemas, e comigo não foi diferente, passei por diversos perrengues e gostaria de falar sobre alguns deles.
+
+### Leitura do IMU
+Os problemas com a leitura do acelerômetro e giroscópio começaram bem cedo, já na primeira vez em que testei a captura desses dados.
+
+De início eu tentei usar apenas o acelerômetro para capturar o que eu entendia ser ângulo atual em que o arduino estava inclinado. Porém em vez de obter 3 valores de ângulo, para x,y e z o que eu recebia eram 2 valores que de fato eram ângulos e um terceiro valor que eu não conseguia compreender.
+
+Depois de muito teste
+
+### Conexão sem fio
+
+### Partículas
+
+### Estrutura do código
