@@ -641,9 +641,13 @@ string[] data = message.Split(' ');
                 gyro[2] = Single.Parse(data[8]);
             }
 ```
-A String que chega aqui não é aleatória nem criptografada, ela é a String que resulta de todos os Serial.print() que são feitos no código do Arduino que está 
+A String que chega aqui não é aleatória nem criptografada, ela é a String que resulta de todos os Serial.print() que são feitos no código do Arduino que está na sessão [Captura de Dados do IMU](https://github.com/ChilmanDev/HandGun/wiki/Desenvolvimento#captura-dos-dados-do-imu) acima. Com esta interpretação da String feita, temos todos os dados necessários para controlar o jogo: Tracking dos 4 dedos, indicação de quando os botões de tiro e calibragem são pressionados e os 3 valores enviados pelo giroscópio. Agora é questão de tratar e usar esses dados.
 
 ### Animação dos dedos
+Para criar a animação da mão eu segui a parte inicial deste [vídeo](https://youtu.be/DxKWq7z4Xao)
+
+<iframe width="560" height="315" src="https://www.youtube.com/embed/DxKWq7z4Xao" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
 
 ### Mira
 
