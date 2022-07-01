@@ -267,7 +267,7 @@ Tanto essas experimentações como o resto do desenvolvimento da Hand Gun foi fe
 
 Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma versão muito similar a que mostrei no planejamento:
 
-![ApplicationFrameHost_vIEYVYlb3W](https://user-images.githubusercontent.com/64097254/176820433-e08ea323-5948-4291-b8ab-3869f658fa6e.jpg)
+![IMG2](https://user-images.githubusercontent.com/64097254/176872992-64897fa8-2354-4515-b543-58a8c68a45a5.png)
 
 A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com o papel e levar até o terra do Arduino, assim é possível usar apenas uma grande área de contato como terra de vários dedos.
 
@@ -545,10 +545,7 @@ Por conta da quantidade de testes eu eu sabia que estavam por vir além da quant
 
 Eu acabei dividindo em duas partes: os inputs que ficam na palma da mão e a breadboard com o Arduino no topo da mão.
 
-
-![IMG_2415](https://user-images.githubusercontent.com/64097254/176829868-81feeeea-7814-452f-a320-a03965dbeadb.png)
-
-![IMG_2411](https://user-images.githubusercontent.com/64097254/176829742-5cf6e7a4-3701-4271-8ff3-2f35b30f0a77.png)
+![glove1](https://user-images.githubusercontent.com/64097254/176873554-75e73f58-669d-46ea-95ae-9635801ff402.png)
 
 Como é possível ver, eu utilizei uma simples caixa de doce para servir de base para a parte dos inputs. Nela eu posicionei o botão de tiro e de re-calibragem, o motor de vibração - esse fica no lado de "dentro" em contato com a palma da mão -, o LED e o terra que completa o mecanismo de tracking dos dedos. Sobre esse último, inicialmente eu tinha apenas a faixa de papel alumínio para fazer o contato com os dedos, assim como indiquei que pode ser feito, porém depois fiz a troca por uma chave de tamanho muito adequado que se mostrou ter um melhor contato.
 
