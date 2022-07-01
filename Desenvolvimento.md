@@ -246,14 +246,13 @@ Este algoritmo foi retirado diretamente do final que foi utilizado no projeto, a
 
 ## Aplicação real + Aduino IDE
 
-Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na massa. Primeiramente apenas experimentei um pouco com funções básicas do Arduino como utilização de botões e acender LEDs. Foi uma pequena experimentação principalmente para perder o medo de estragar alguma coisa e começar a me acostumar com os componentes.
+Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na massa. Primeiramente para utilizar o Arduino é necessário baixar a [Arduino IDE](https://www.arduino.cc/en/software), o que possibilita enviar o código para o Arduino para que então funcione. Com isso, apenas experimentei um pouco com funções básicas do Arduino como utilização de botões e acender LEDs. Foi uma pequena experimentação principalmente para perder o medo de estragar alguma coisa e começar a me acostumar com os componentes.
 
 Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma versão muito similar a essa, que mostrei no planejamento:
 
-
-
 ![dedos](https://user-images.githubusercontent.com/64097254/176812997-70e403fc-b47b-436e-9781-c142da5ffca6.png)
 
+A imagem é apenas para referência pois não tenho recordação do sistema que montei de fato para fazer o teste. A maior diferença em relação ao mostrado acima é que em vez de depender de um polo negativo/terra para cada um dos 4 dedos, passei a usar o mesmo para todos. A forma que fiz foi encapar a parte externa de uma pequena caixa com papel alumínio e fazer um cabo entrar em contato com ela e levar até o ground do Arduino.
 
 
 ## Unity
