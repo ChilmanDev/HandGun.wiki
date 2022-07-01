@@ -12,6 +12,7 @@ _Disponível [aqui](https://www.tinkercad.com/things/1nV3yoBIb2A)_
 
 
 `fgj
+
 fg`
 
 A primeira versão, por mais que bem mais simples do que a final, se mostrou promissora, esta versão foi desenvolvida ainda durante a etapa de planejamento, por isso que contém os sensores flexíveis. Nesta versão minha única preocupação foi captar os dados dos sensores flexíveis, pois eu imaginava até então que o tracking dos dedos seriam uma das partes mais complexas.
