@@ -28,7 +28,7 @@ Como o código está bagunçado e sem comentários além do jogo não possuir um
 * Input de Arduino ou de Mouse: o projeto suporta utilizar o teclado na fase para comandar o jogo, selecionar o tipo de Input é simples
   * Encontre o objeto RighHandController na cena da fase
   * Este possui um componente ArduinoController e KeyboardController, faça questão de deixar apenas o desejado ativo. Deixando o KeyboardController ativo e o ArduinoController desativado faz o jogo funcionar inteiramente por teclado, o contrário é o setup padrão por Arduino
-    * Controlando pelo teclado WASD ou setas controlam a posição da mão, E atira, R recarrega e as letras UIOP permitem fechar os dedos da mão.
+    * Controlando pelo teclado WASD ou setas controlam a posição da mão, E atira, R recarrega e as teclas UIOP permitem fechar os dedos da mão.
 * Criação de fase: é simples e rápido para fazer a criação de uma nova fase.
   * Duplique uma fase existente
   * Substitua o arquivo de música - O GameObject que possui esse elemento vai estar nomeado algo como "100BPM - Nome da música"
