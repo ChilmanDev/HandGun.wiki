@@ -1,1 +1,13 @@
-Welcome to the HandGun wiki!
+texto intro
+
+***
+
+## Conceito
+
+
+### Arduino - Cérebro
+
+
+### Tracking dos dedos
+
+## Gameplay
