@@ -46,3 +46,6 @@ Existem algumas coisa que não são explicadas dentro do jogo que são important
 * Cargas/Munição:
   * Você tem 3 cargas de "feitiço/munição", quando elas acabam seus disparos não são mais contabilizados
   * Atirar "no nada" ou usar o tipo de tiro errado num alvo gasta uma carga
+* "Cheat code":
+  * Pressionar a tecla "Numpad 7" durante uma fase faz ela encerrar instantaneamente
+  * Isso não causa nenhum erro no jogo, e a pontuação é referente ao quanto da fase você jogou então também funciona normalmente
