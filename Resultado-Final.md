@@ -51,10 +51,7 @@ Existem algumas coisa que não são explicadas dentro do jogo que são important
   * Isso não causa nenhum erro no jogo, e a pontuação é referente ao quanto da fase você jogou então também funciona normalmente
 
 ## Demonstração
-Uma curta e simples demonstração do projeto em funcionamento
-
-
-
+Uma curta e simples demonstração da Hand Gun em funcionamento
 
 [![thumbvideo](https://user-images.githubusercontent.com/64097254/176993276-a5190db1-5d95-477a-b366-a7c563012e68.png)](https://user-images.githubusercontent.com/64097254/176993080-abe81e4b-e046-4ae8-93e3-7b9f4e5e6bab.mp4)
 
