@@ -49,3 +49,10 @@ Existem algumas coisa que não são explicadas dentro do jogo que são important
 * "Cheat code":
   * Pressionar a tecla "Numpad 7" durante uma fase faz ela encerrar instantaneamente
   * Isso não causa nenhum erro no jogo, e a pontuação é referente ao quanto da fase você jogou então também funciona normalmente
+
+## Demonstração
+Uma curta e simples demonstração do projeto em funcionamento
+
+https://user-images.githubusercontent.com/64097254/176993080-abe81e4b-e046-4ae8-93e3-7b9f4e5e6bab.mp4
+
+
