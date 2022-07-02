@@ -260,7 +260,7 @@ Segue a lista de componentes utilizados:
 * 1 x LED Vermelho
 * 1 x Breadboard Half-size
 ```
-Lembrando que não estão inclusos jumpers, os mecanismos de tracking dos dedos nem nenhum dos materiais para montagem estrutural da luva. 
+Lembrando que não estão inclusos fios, os mecanismos de tracking dos dedos nem nenhum dos materiais para montagem estrutural da luva. 
 
 ## Aplicação real + Aduino IDE
 
@@ -268,7 +268,7 @@ Com os modelos já estruturados no Tinkercad, agora era hora de botar a mão na 
 
 ![IMG_2235-2](https://user-images.githubusercontent.com/64097254/176872489-8fabcf9f-b1d4-4a6e-9345-2d985201567f.png)
 
-Tanto essas experimentações como o resto do desenvolvimento da Hand Gun foi feito utilizando, além do Arduino, uma breadboard e itens de um kit iniciante de Arduino(componentes como jumpers, resístores de frequências variadas, botões, LEDs).
+Tanto essas experimentações como o resto do desenvolvimento da Hand Gun foi feito utilizando, além do Arduino, uma breadboard e itens de um kit iniciante de Arduino(componentes como fios, resístores de frequências variadas, botões, LEDs).
 
 Em seguida testei pela primeira vez o sistema de tracking dos dedos com uma versão muito similar a que mostrei no planejamento:
 
