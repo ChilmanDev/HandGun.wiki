@@ -54,6 +54,8 @@ Existem algumas coisa que não são explicadas dentro do jogo que são important
 Uma curta e simples demonstração do projeto em funcionamento
 
 
-[![KUK3fns2Z2](https://user-images.githubusercontent.com/64097254/176993190-3942b947-1542-40c3-b21e-4010870cd2b1.png)](https://user-images.githubusercontent.com/64097254/176993080-abe81e4b-e046-4ae8-93e3-7b9f4e5e6bab.mp4)
+
+
+[![thumbvideo](https://user-images.githubusercontent.com/64097254/176993276-a5190db1-5d95-477a-b366-a7c563012e68.png)](https://user-images.githubusercontent.com/64097254/176993080-abe81e4b-e046-4ae8-93e3-7b9f4e5e6bab.mp4)
 
 
